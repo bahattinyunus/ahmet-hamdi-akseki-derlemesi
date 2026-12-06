@@ -134,3 +134,6 @@ Ahmet Hamdi Akseki'nin eserlerinin metinleri, Türkiye Cumhuriyeti Fikir ve Sana
 
 ```
 
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
